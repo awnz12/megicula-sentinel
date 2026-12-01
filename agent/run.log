@@ -1,0 +1,49 @@
+[14:53:20] Megicula Sentinel starting | vault 0xa9eb48d34d6a0dd9d808a38e24efe0f0fcf7c956 | rpc http://127.0.0.1:8545
+[14:53:21] INIT spot 2.0000 mUSD/mHSK | EMA 2.0000 | vault: 500.00 mHSK + 2000.00 mUSD | equity 3000.00 mUSD | PnL +0.00% | trades 0 | halted=False paused=False
+[14:53:21] tick 1: spot 2.0000 ema 2.0000 equity 3000.00 mUSD
+[14:53:28] tick 2: spot 1.9281 ema 1.9820 equity 2964.03 mUSD
+[14:53:28] SIGNAL buy: spot 1.9281 is 2.80% below EMA -> buyA 177.84 mUSD
+[14:53:28] TRADE buy confirmed 0xb3996d926ace9dbf0492f813f1b5b7e434329b375dd3b233c65bf51fc376548a
+[14:53:34] tick 3: spot 1.9983 ema 1.9861 equity 3003.43 mUSD
+[14:53:35] STATUS spot 1.9983 mUSD/mHSK | EMA 1.9861 | vault: 591.14 mHSK + 1822.16 mUSD | equity 3003.43 mUSD | PnL +0.11% | trades 1 | halted=False paused=False
+[14:53:41] tick 4: spot 1.9983 ema 1.9891 equity 3003.43 mUSD
+[14:53:47] tick 5: spot 1.9260 ema 1.9734 equity 2960.71 mUSD
+[14:53:47] SIGNAL buy: spot 1.9260 is 2.46% below EMA -> buyA 177.64 mUSD
+[14:53:47] TRADE buy confirmed 0xf70b3ac584e485029bc0ea29152a137ff8421e067b9fa0b19fdee2be108e8d5d
+[14:53:53] tick 6: spot 2.0149 ema 1.9838 equity 3019.25 mUSD
+[14:53:53] SIGNAL sell: spot 2.0149 is 1.57% above EMA -> sellA 89.9062 mHSK
+[14:53:53] TRADE sell confirmed 0x2fe85ae0eac83a0446ee956c7b4dbf66548e73688e4cbce510384752e5b3f4ae
+[14:53:59] tick 7: spot 1.9203 ema 1.9679 equity 2961.03 mUSD
+[14:53:59] SIGNAL buy: spot 1.9203 is 2.48% below EMA -> buyA 177.66 mUSD
+[14:53:59] TRADE buy confirmed 0x7db4411e193fd49c7c73ac3c82be92186f7f80629a5d5bc2a46b5e362d01e2fc
+[14:54:05] CONFIG trade size set to 8.0% of equity
+[14:54:05] tick 8: spot 1.8979 ema 1.9504 equity 2943.60 mUSD
+[14:54:05] SIGNAL buy: spot 1.8979 is 2.77% below EMA -> buyA 235.49 mUSD
+[14:54:06] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:54:09] STATUS spot 1.9709 mUSD/mHSK | EMA 1.9504 | vault: 683.78 mHSK + 1645.85 mUSD | equity 2993.51 mUSD | PnL -0.22% | trades 4 | halted=False paused=False
+[14:54:12] tick 9: spot 1.9322 ema 1.9458 equity 2967.05 mUSD
+[14:54:18] tick 10: spot 1.9939 ema 1.9579 equity 3009.27 mUSD
+[14:54:18] SIGNAL sell: spot 1.9939 is 1.84% above EMA -> sellA 120.7370 mHSK
+[14:54:18] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:54:24] tick 11: spot 1.9363 ema 1.9525 equity 2969.88 mUSD
+[14:54:30] tick 12: spot 1.9847 ema 1.9605 equity 3002.97 mUSD
+[14:54:30] SIGNAL sell: spot 1.9847 is 1.23% above EMA -> sellA 121.0434 mHSK
+[14:54:30] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:54:36] tick 13: spot 2.0318 ema 1.9783 equity 3035.14 mUSD
+[14:54:36] SIGNAL sell: spot 2.0318 is 2.70% above EMA -> sellA 119.5074 mHSK
+[14:54:36] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:54:42] tick 14: spot 2.0318 ema 1.9917 equity 3035.14 mUSD
+[14:54:42] SIGNAL sell: spot 2.0318 is 2.01% above EMA -> sellA 119.5074 mHSK
+[14:54:42] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:54:48] tick 15: spot 1.9855 ema 1.9902 equity 3003.53 mUSD
+[14:54:54] tick 16: spot 2.0296 ema 2.0000 equity 3033.64 mUSD
+[14:54:54] SIGNAL sell: spot 2.0296 is 1.48% above EMA -> sellA 119.5772 mHSK
+[14:54:54] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:55:00] tick 17: spot 1.9983 ema 1.9996 equity 3012.25 mUSD
+[14:55:06] tick 18: spot 1.9223 ema 1.9803 equity 2960.25 mUSD
+[14:55:06] SIGNAL buy: spot 1.9223 is 3.02% below EMA -> buyA 236.82 mUSD
+[14:55:07] BLOCKED by AgentVault risk limits: RPC eth_estimateGas error: {'code': 3, 'message': 'execution reverted: trade exceeds per-trade cap', 'data': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001b74726164652065786365656473207065722d7472616465206361700000000000'} — agent stands down, no trade placed
+[14:55:09] STATUS spot 1.9223 mUSD/mHSK | EMA 1.9803 | vault: 683.78 mHSK + 1645.85 mUSD | equity 2960.25 mUSD | PnL -1.32% | trades 4 | halted=False paused=False
+[14:55:13] tick 19: spot 1.9779 ema 1.9797 equity 2998.33 mUSD
+[14:55:17] agent stopping (operator quit)
+[14:55:19] FINAL spot 1.9183 mUSD/mHSK | EMA 1.9797 | vault: 683.78 mHSK + 1645.85 mUSD | equity 2957.56 mUSD | PnL -1.41% | trades 4 | halted=False paused=False

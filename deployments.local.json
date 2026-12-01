@@ -1,0 +1,26 @@
+{
+  "project": "Megicula Sentinel",
+  "network": "HSK Chain Testnet",
+  "chainId": 133,
+  "rpc": "http://127.0.0.1:8545",
+  "explorer": "https://testnet-explorer.hskchain.net",
+  "deployer": "0x58506d95D926A05A30775AB3F66EaAa106fb9bf7",
+  "agent": "0x58506d95D926A05A30775AB3F66EaAa106fb9bf7",
+  "contracts": {
+    "mHSK": "0x9a55f4e496e9a05ad09ced2574a6671e647c90a6",
+    "mUSD": "0x4174b130e716451cf0ba32581120123f7026c4c4",
+    "amm": "0xc2f777e84fe20bd695f666751c42d352443090b1",
+    "vault": "0xa9eb48d34d6a0dd9d808a38e24efe0f0fcf7c956"
+  },
+  "deployTxs": {
+    "mHSK": "0x19a4947818760056e95ab88bd6c29889df633f03cf004cb9dbc6d436eba72178",
+    "mUSD": "0x855bff1c4779c09cf1d6992ce79c38b22c354ac873bddd6d095568470870fb59",
+    "amm": "0xef1a6ea475a6a7c29ab249445aca4637226086fd6553d858778bd63adb014c8c",
+    "vault": "0x3a7f4edd4bcb84e26f72b06dda8471d448228d2363f3adf28444c6da1ec43eaa"
+  },
+  "riskParams": {
+    "maxTradeB": "200 mUSD",
+    "dailyCapB": "1000 mUSD",
+    "stopLossBps": 1000
+  }
+}
